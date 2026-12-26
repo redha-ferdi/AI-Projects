@@ -1,0 +1,14 @@
+{
+  "mode": "extractive",
+  "question": "sauvegarde restauration",
+  "found": true,
+  "sources": [
+    {
+      "id": "KB-004",
+      "title": "Sauvegarde et restauration",
+      "excerpt": "Contrôler les erreurs de sauvegarde et le dernier point de restauration disponible. Vérifier la copie isolée et réaliser un test de restauration dans un environnement de recette. Documenter l'intégrité, le RPO, le RTO et les écarts.",
+      "score": 4.995575
+    }
+  ],
+  "message": "Consulter les extraits ci-dessous avant décision."
+}

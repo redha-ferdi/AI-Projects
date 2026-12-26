@@ -1,0 +1,27 @@
+{
+  "mode": "supervised_triage",
+  "classification": {
+    "label": "Sécurité",
+    "candidate": "Sécurité",
+    "model_probability": 0.9222,
+    "margin": 0.8956,
+    "known_terms": 4,
+    "review_required": true
+  },
+  "knowledge": {
+    "mode": "extractive",
+    "question": "Alerte EDR malware suspect",
+    "found": true,
+    "sources": [
+      {
+        "id": "KB-003",
+        "title": "Alerte EDR et incident sécurité",
+        "excerpt": "Préserver les journaux, identifier l'actif et l'identité concernés, vérifier le contexte de l'alerte EDR, puis solliciter le SOC ou le RSSI pour qualifier l'incident. Toute décision d'isolement ou de remédiation doit suivre le processus autorisé.",
+        "score": 4.335936
+      }
+    ],
+    "message": "Consulter les extraits ci-dessous avant décision."
+  },
+  "next_step": "Faire valider catégorie, impact, urgence et procédure par le responsable.",
+  "actions_executed": false
+}
