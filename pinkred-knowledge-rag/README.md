@@ -1,5 +1,11 @@
 # pinkred · Knowledge Assistant RAG
 
+<!-- pinkred:identity:start -->
+**pinkred AI & AIOps Lab — Redha Ferdi**
+
+*Infrastructure IT & IA appliquée · Architecture de solutions et gouvernance — Recherche documentaire BM25, RAG et Ollama*
+<!-- pinkred:identity:end -->
+
 ![pinkred — emblème cyber](assets/pinkred.webp)
 
 **Brand: pinkred · Redha Ferdi · v3.0.0**

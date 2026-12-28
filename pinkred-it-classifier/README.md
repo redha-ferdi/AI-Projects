@@ -1,5 +1,11 @@
 # pinkred · IT Incident Classifier
 
+<!-- pinkred:identity:start -->
+**pinkred AI & AIOps Lab — Redha Ferdi**
+
+*Infrastructure IT & IA appliquée · Architecture de solutions et gouvernance — Classification des incidents par Naive Bayes*
+<!-- pinkred:identity:end -->
+
 ![pinkred — emblème cyber](assets/pinkred.webp)
 
 **Brand: pinkred · Redha Ferdi · v3.0.0**

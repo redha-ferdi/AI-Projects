@@ -1,5 +1,11 @@
 # pinkred · AI Agents — supervised workflow
 
+<!-- pinkred:identity:start -->
+**pinkred AI & AIOps Lab — Redha Ferdi**
+
+*Infrastructure IT & IA appliquée · Architecture de solutions et gouvernance — Agents IA supervisés et automatisation IT*
+<!-- pinkred:identity:end -->
+
 ![pinkred — emblème cyber](assets/pinkred.webp)
 
 **Brand: pinkred · Redha Ferdi · v3.0.0**

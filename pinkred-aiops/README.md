@@ -1,5 +1,11 @@
 # pinkred · AIOps Incident Assistant
 
+<!-- pinkred:identity:start -->
+**pinkred AI & AIOps Lab — Redha Ferdi**
+
+*Infrastructure IT & IA appliquée · Architecture de solutions et gouvernance — AIOps · Assistance à l’exploitation et incidents IT*
+<!-- pinkred:identity:end -->
+
 ![pinkred — emblème cyber](assets/pinkred.webp)
 
 **Brand: pinkred · Redha Ferdi · v3.0.0**
