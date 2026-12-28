@@ -26,7 +26,7 @@ def validate_response(raw,allowed):
             "warning":"Citation IDs checked; factual grounding has not been verified."}
 
 def generate(question,sources,model):
-    if not isinstance(model,str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._:-]{0,100}",model) or model.endswith(":cloud"):
+    if not isinstance(model,str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._:-]{0,100}",model) or model.lower().endswith((":cloud","-cloud")):
         raise ValueError("Specify the name of an installed local model, not a cloud model")
     if not sources:raise ValueError("No matching source; generation refused")
     if len(question)>2000:raise ValueError("Question too long")

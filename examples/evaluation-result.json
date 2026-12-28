@@ -2,7 +2,80 @@
   "count": 10,
   "correct": 10,
   "accuracy": 1.0,
-  "note": "Small synthetic holdout; not a production benchmark.",
+  "coverage": 0.8,
+  "accepted_accuracy": 1.0,
+  "labels": [
+    "Applicatif",
+    "Infrastructure",
+    "Réseau",
+    "Sécurité",
+    "ABSTAIN"
+  ],
+  "confusion_matrix": {
+    "Applicatif": {
+      "Applicatif": 2,
+      "Infrastructure": 0,
+      "Réseau": 0,
+      "Sécurité": 0,
+      "ABSTAIN": 0
+    },
+    "Infrastructure": {
+      "Applicatif": 0,
+      "Infrastructure": 2,
+      "Réseau": 0,
+      "Sécurité": 0,
+      "ABSTAIN": 0
+    },
+    "Réseau": {
+      "Applicatif": 0,
+      "Infrastructure": 0,
+      "Réseau": 2,
+      "Sécurité": 0,
+      "ABSTAIN": 0
+    },
+    "Sécurité": {
+      "Applicatif": 0,
+      "Infrastructure": 0,
+      "Réseau": 0,
+      "Sécurité": 2,
+      "ABSTAIN": 0
+    },
+    "ABSTAIN": {
+      "Applicatif": 0,
+      "Infrastructure": 0,
+      "Réseau": 0,
+      "Sécurité": 0,
+      "ABSTAIN": 2
+    }
+  },
+  "per_label": {
+    "Applicatif": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Infrastructure": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Réseau": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Sécurité": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "ABSTAIN": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "note": "Small synthetic holdout; not a production benchmark. Model scores are not calibrated.",
   "results": [
     {
       "text": "Tunnel VPN du site sans connectivité",

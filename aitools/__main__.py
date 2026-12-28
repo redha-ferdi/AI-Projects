@@ -12,7 +12,7 @@ def main(argv=None):
     for name in ("classify","ask","triage"):
         s=sub.add_parser(name);s.add_argument("text")
         if name=="ask":s.add_argument("--model")
-    sub.add_parser("evaluate")
+    sub.add_parser("evaluate").add_argument("--challenge",action="store_true")
     for s in sub.choices.values():s.add_argument("--output",type=Path)
     a=p.parse_args(argv)
     try:
@@ -21,7 +21,7 @@ def main(argv=None):
         if a.command in {"classify","triage","evaluate"}:
             model=Classifier(load_dataset(ROOT/"examples/train.json"))
         if a.command=="classify":result=model.predict(a.text)
-        elif a.command=="evaluate":result=evaluate(model,load_dataset(ROOT/"examples/eval.json",True))
+        elif a.command=="evaluate":result=evaluate(model,load_dataset(ROOT/("examples/challenge.json" if a.challenge else "examples/eval.json"),True))
         else:
             result=answer(a.text,load_knowledge(ROOT/"knowledge/runbooks.json"))
             if a.command=="triage":

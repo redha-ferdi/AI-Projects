@@ -1,9 +1,67 @@
 [
-  {"id":"KB-001","title":"Incident VPN ou réseau","text":"Vérifier la supervision du tunnel VPN, la connectivité, le routage, la résolution DNS et la synchronisation temporelle. Identifier les sites affectés et les derniers changements. Escalader au responsable réseau pour toute modification de configuration."},
-  {"id":"KB-002","title":"Saturation du stockage","text":"Contrôler la capacité et la latence des datastores, les snapshots, le thin provisioning et les chemins SAN. Comparer les tendances et les seuils. Ne pas supprimer un snapshot ou déplacer une charge sans analyse et validation."},
-  {"id":"KB-003","title":"Alerte EDR et incident sécurité","text":"Préserver les journaux, identifier l'actif et l'identité concernés, vérifier le contexte de l'alerte EDR, puis solliciter le SOC ou le RSSI pour qualifier l'incident. Toute décision d'isolement ou de remédiation doit suivre le processus autorisé."},
-  {"id":"KB-004","title":"Sauvegarde et restauration","text":"Contrôler les erreurs de sauvegarde et le dernier point de restauration disponible. Vérifier la copie isolée et réaliser un test de restauration dans un environnement de recette. Documenter l'intégrité, le RPO, le RTO et les écarts."},
-  {"id":"KB-005","title":"Erreur applicative et API","text":"Vérifier les erreurs HTTP, les journaux de l'application et de l'API, la disponibilité des dépendances et la base de données. Reproduire sur des données de test, identifier les changements récents et coordonner avec l'équipe applicative."},
-  {"id":"KB-006","title":"Continuité et reprise après sinistre","text":"Évaluer l'impact métier, les objectifs RTO et RPO, la disponibilité du site de secours et la cohérence des données. Suivre la procédure PRA validée et obtenir une décision de bascule formelle avant tout changement."},
-  {"id":"KB-007","title":"Gouvernance des accès","text":"Vérifier le propriétaire du compte, les habilitations, l'authentification MFA et les changements de privilèges. Comparer aux demandes approuvées. Ne pas désactiver un compte sans qualification et autorisation."}
+  {
+    "id": "KB-001",
+    "title": "Incident VPN ou réseau",
+    "text": "Vérifier la supervision du tunnel VPN, la connectivité, le routage, la résolution DNS et la synchronisation temporelle. Identifier les sites affectés et les derniers changements. Escalader au responsable réseau pour toute modification de configuration."
+  },
+  {
+    "id": "KB-002",
+    "title": "Saturation du stockage",
+    "text": "Contrôler la capacité et la latence des datastores, les snapshots, le thin provisioning et les chemins SAN. Comparer les tendances et les seuils. Ne pas supprimer un snapshot ou déplacer une charge sans analyse et validation."
+  },
+  {
+    "id": "KB-003",
+    "title": "Alerte EDR et incident sécurité",
+    "text": "Préserver les journaux, identifier l'actif et l'identité concernés, vérifier le contexte de l'alerte EDR, puis solliciter le SOC ou le RSSI pour qualifier l'incident. Toute décision d'isolement ou de remédiation doit suivre le processus autorisé."
+  },
+  {
+    "id": "KB-004",
+    "title": "Sauvegarde et restauration",
+    "text": "Contrôler les erreurs de sauvegarde et le dernier point de restauration disponible. Vérifier la copie isolée et réaliser un test de restauration dans un environnement de recette. Documenter l'intégrité, le RPO, le RTO et les écarts."
+  },
+  {
+    "id": "KB-005",
+    "title": "Erreur applicative et API",
+    "text": "Vérifier les erreurs HTTP, les journaux de l'application et de l'API, la disponibilité des dépendances et la base de données. Reproduire sur des données de test, identifier les changements récents et coordonner avec l'équipe applicative."
+  },
+  {
+    "id": "KB-006",
+    "title": "Continuité et reprise après sinistre",
+    "text": "Évaluer l'impact métier, les objectifs RTO et RPO, la disponibilité du site de secours et la cohérence des données. Suivre la procédure PRA validée et obtenir une décision de bascule formelle avant tout changement."
+  },
+  {
+    "id": "KB-007",
+    "title": "Gouvernance des accès",
+    "text": "Vérifier le propriétaire du compte, les habilitations, l'authentification MFA et les changements de privilèges. Comparer aux demandes approuvées. Ne pas désactiver un compte sans qualification et autorisation."
+  },
+  {
+    "id": "KB-008",
+    "title": "Hôte VMware et capacité cluster",
+    "text": "Examiner les alertes ESXi et vCenter, la charge CPU et mémoire, les états HA/DRS et les ressources disponibles après indisponibilité d’un hôte. Comparer aux seuils validés et escalader au responsable infrastructure avant toute migration."
+  },
+  {
+    "id": "KB-009",
+    "title": "Dépannage DNS et DHCP",
+    "text": "Comparer la résolution DNS depuis un poste de recette et les paramètres DHCP, passerelle, VLAN et bail IP. Consulter les journaux et la supervision réseau. Ne modifier aucune configuration sans validation."
+  },
+  {
+    "id": "KB-010",
+    "title": "Phishing et courriel suspect",
+    "text": "Ne pas cliquer sur les liens ni ouvrir les pièces jointes. Conserver les éléments du courriel conformément à la politique interne et signaler au SOC. Le responsable sécurité valide toute mesure de confinement."
+  },
+  {
+    "id": "KB-011",
+    "title": "Incident base SQL et saturation",
+    "text": "Consulter la supervision SQL, les erreurs, les sessions et les temps de réponse de la base de données. Vérifier les dépendances de l’application et les changements récents. Escalader au DBA ; aucune requête de modification en production."
+  },
+  {
+    "id": "KB-012",
+    "title": "Service Windows arrêté",
+    "text": "Vérifier l’état du service Windows, les journaux système, les dépendances et la capacité mémoire ou disque. Consulter les changements récents et solliciter le responsable infrastructure avant redémarrage."
+  },
+  {
+    "id": "KB-013",
+    "title": "Gestion des incidents majeurs et SLA",
+    "text": "Qualifier l’impact métier, l’urgence, le périmètre et les utilisateurs affectés. Ouvrir un ticket, désigner un responsable, suivre le SLA applicable et organiser des points de situation. Documenter les décisions et le retour d’expérience."
+  }
 ]

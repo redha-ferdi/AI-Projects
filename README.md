@@ -1,62 +1,89 @@
-# AI Projects | Redha Ferdi
+# AI Projects — Redha Ferdi
 
-IA appliquée à l'exploitation IT • Classification automatique • Recherche documentaire • RAG • Agents supervisés
+**IT Incident Intelligence · Naive Bayes · BM25 · RAG local avec Ollama**
 
-Portfolio de démonstration autour de l'IA et de l'automatisation, complémentaire aux projets infrastructure, cybersécurité et Python. Les cas d'usage sont fictifs et ne sont pas des preuves d'un déploiement d'IA en production.
+Assistant de triage IT de démonstration, conçu pour illustrer l'usage de l'intelligence artificielle dans les activités BUILD & RUN, l'exploitation des infrastructures et la cybersécurité. Aucun système client n'est utilisé.
 
-## Trois démonstrateurs
-
-| Projet | Description |
-|---|---|
-| **IT Incident Classifier** | Modèle Naive Bayes multinomial entraîné sur un petit jeu de tickets synthétiques, avec abstention et revue humaine |
-| **Local Knowledge Assistant** | Recherche documentaire BM25, restitution d'extraits et références ; génération RAG facultative avec un modèle Ollama local |
-| **IT Triage Assistant** | Orchestration de la classification et de la recherche pour proposer des procédures, sans modification de système ni exécution d'action |
-
-```mermaid
-flowchart LR
-  A[Ticket fictif] --> B[Classification]
-  A --> C[Recherche documentaire BM25]
-  B --> D[Proposition de triage]
-  C --> D
-  C -. option locale .-> L[Modèle LLM]
-  L --> D
-  D --> H[Validation humaine]
-```
-
-## Démarrer sans installation de dépendances
+## Démarrage rapide
 
 Python 3.10+ ; bibliothèque standard uniquement.
 
 ```bash
+python -m aitools.webapp
+```
+
+Ouvrir **http://127.0.0.1:8766** dans le navigateur. Le serveur écoute uniquement sur l'interface loopback. Ctrl+C pour l'arrêter. Sur Windows, il est également possible de lancer `launch.bat`. Si le port est occupé, utiliser `python -m aitools.webapp --port 8767`.
+
+| Fonction | Démonstration |
+|---|---|
+| Naive Bayes multinomial | 48 tickets synthétiques, 4 catégories, lissage de Laplace, score relatif par catégorie, marge et abstention |
+| BM25 | 13 procédures fictives indexées, termes correspondants, score lexical et extraits référencés |
+| RAG Ollama facultatif | Synthèse à partir des sources retenues, citations contrôlées syntaxiquement, retour au mode extractif dans l'interface si le modèle échoue |
+| IT Triage Assistant | Classification et recherche réunies ; export JSON et validation humaine |
+| Évaluation | Matrice de confusion, couverture, précision/rappel et résultats cas par cas |
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U[Ticket fictif] --> NB[Naive Bayes]
+    U --> BM[BM25 local]
+    NB --> V[Proposition de triage]
+    BM --> V
+    BM -. option explicite .-> R[Ollama local]
+    R --> V
+    V --> H[Validation humaine]
+```
+
+L'interface web et la CLI utilisent les mêmes modules Python. Aucun appel externe, téléchargement de modèle, compte ni dépendance réseau n'est requis en mode extractif. L'assistant n'exécute aucune commande de remédiation. Les données saisies ne sont pas persistées côté serveur ; l'utilisateur peut exporter le résultat localement.
+
+## Ligne de commande
+
+```bash
 python -m aitools classify "Tunnel VPN indisponible et perte de connectivité"
 python -m aitools ask "Comment vérifier une sauvegarde et une restauration ?"
-python -m aitools triage "Alerte EDR sur un poste, événement suspect"
+python -m aitools triage "Alerte EDR malware suspect"
 python -m aitools evaluate
+python -m aitools evaluate --challenge
 python -m unittest discover -s tests -v
 ```
 
-Le mode par défaut fonctionne intégralement hors ligne. Il ne simule pas un LLM : la classification utilise un vrai algorithme probabiliste simple et la recherche retourne des extraits de fichiers. Un document doit contenir au moins la moitié des termes significatifs de la question pour être proposé.
+### RAG local avec Ollama
 
-### Génération RAG locale facultative
+Installer Ollama séparément et choisir un modèle local compatible avec le matériel disponible. Vérifier la configuration et la politique réseau du serveur, puis relever le nom exact du modèle déjà installé. Le projet ne télécharge aucun modèle et n'utilise aucun service payant par défaut.
 
-Avec un serveur Ollama installé localement et un modèle local déjà téléchargé, indiquer son nom exact :
+Dans l'interface, choisir le mode **Triage** ou **Recherche documentaire**, cocher « Activer la génération RAG locale » et saisir le nom du modèle. En CLI :
 
 ```bash
 python -m aitools ask "Quelle procédure pour un incident VPN ?" --model nom-du-modele-local
 ```
 
-Ce mode envoie uniquement la question et les extraits retenus au serveur Ollama sur 127.0.0.1. Ne pas utiliser un modèle distant ou des documents confidentiels dans ce démonstrateur. Le modèle doit être choisi et installé par l'utilisateur ; aucune installation ni requête payante n'est déclenchée. L'interface locale n'a pas été exécutée avec un LLM réel pendant la création du dépôt ; elle est testée à l'aide d'une réponse simulée.
+Seuls la question et les extraits retenus sont envoyés à `http://127.0.0.1:11434/api/generate`. Les identifiants explicitement marqués cloud sont refusés ; un endpoint loopback ne suffit pas à prouver que le modèle ne relaie jamais vers le cloud. La configuration Ollama doit donc être contrôlée. Sans source pertinente, aucune génération n'est lancée. Les réponses citées restent à vérifier : une citation valide n'est pas une preuve de fidélité factuelle.
 
-## Dossiers
+Dans cette version, la génération a été contrôlée avec des réponses simulées, pas avec un modèle Ollama installé en conditions réelles.
 
-| Ressource | Contenu |
-|---|---|
-| [Knowledge base](knowledge/) | Procédures IT synthétiques et référencées |
-| [Examples](examples/) | Données d'entraînement et d'évaluation séparées, résultats reproductibles |
-| [AI governance](docs/ai-governance.md) | Architecture, confidentialité, limites et critères d'évaluation |
-| [Prompt design](docs/prompt-design.md) | Gestion du contexte et des citations, agents supervisés |
-| [Tests](tests/) | Tests de classification, recherche, abstention et validation de sortie |
+## Résultats reproductibles
 
-Les jeux de données sont très petits et synthétiques ; les scores ne représentent pas une performance de production. Les références du mode RAG font l'objet d'un contrôle syntaxique, mais leur présence ne prouve pas l'exactitude du texte généré. Toute recommandation doit être validée par un professionnel avant action.
+| Jeu indépendant de l'entraînement | Cas corrects | Couverture des prédictions acceptées |
+|---|---:|---:|
+| [Référence](examples/evaluation-result.json) | 10/10 | 80 % |
+| [Challenge synthétique](examples/challenge-result.json) | 20/20 | 80 % |
+
+Les catégories hors périmètre et ambiguës peuvent être classées en abstention. Les résultats incluent les abstentions attendues ; aucun chiffre n'est une mesure de précision en production. Ces petits jeux synthétiques sont construits pour illustrer le comportement fonctionnel, non un benchmark indépendant en entreprise.
+
+## Structure
+
+- `aitools/classifier.py` — modèle Naive Bayes et évaluation.
+- `aitools/retrieval.py` — index BM25 et restitution des sources.
+- `aitools/local_llm.py` — client Ollama facultatif.
+- `aitools/webapp.py` et `aitools/web/` — serveur HTTP local et interface responsive.
+- `examples/` — entraînement, jeux d'évaluation et résultats.
+- `knowledge/` — base de procédures synthétiques.
+- `docs/` — gouvernance IA et conception du prompt.
+- `tests/` — 31 tests Python ; pipeline GitHub Actions.
+
+## Confidentialité et limites
+
+Démonstrateur local, non destiné à être exposé sur Internet. Il n'existe pas d'authentification multi-utilisateur ni de journal d'audit sécurisé de production. Les protections HTTP réduisent les risques de requêtes cross-origin, sans constituer un durcissement complet. Ne pas saisir de secrets, données de santé ou données clients. Les décisions et recommandations doivent être validées par un professionnel.
 
 **Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
