@@ -1,0 +1,74 @@
+{
+  "brand": "pinkred",
+  "author": "Redha Ferdi",
+  "mode": "supervised_triage",
+  "classification": {
+    "known_terms": 3,
+    "term_count": 3,
+    "coverage": 1.0,
+    "review_required": true,
+    "unknown_terms": [],
+    "label": "Réseau",
+    "candidate": "Réseau",
+    "reason": "Candidate identified",
+    "model_probability": 0.9577,
+    "margin": 0.9433,
+    "probabilities": [
+      {
+        "label": "Réseau",
+        "score": 0.9577
+      },
+      {
+        "label": "Applicatif",
+        "score": 0.0144
+      },
+      {
+        "label": "Sécurité",
+        "score": 0.014
+      },
+      {
+        "label": "Infrastructure",
+        "score": 0.0138
+      }
+    ],
+    "evidence": [
+      {
+        "term": "reseau",
+        "occurrences": 1,
+        "log_advantage": 1.765
+      },
+      {
+        "term": "vpn",
+        "occurrences": 1,
+        "log_advantage": 1.3595
+      },
+      {
+        "term": "tunnel",
+        "occurrences": 1,
+        "log_advantage": 1.0718
+      }
+    ]
+  },
+  "knowledge": {
+    "mode": "extractive",
+    "question": "VPN tunnel réseau",
+    "found": true,
+    "sources": [
+      {
+        "id": "KB-001",
+        "title": "Incident VPN ou réseau",
+        "excerpt": "Vérifier la supervision du tunnel VPN, la connectivité, le routage, la résolution DNS et la synchronisation temporelle. Identifier les sites affectés et les derniers changements. Escalader au responsable réseau pour toute modification de configuration.",
+        "score": 7.665394,
+        "coverage": 1.0,
+        "matched_terms": [
+          "reseau",
+          "tunnel",
+          "vpn"
+        ]
+      }
+    ],
+    "message": "Consulter les extraits ci-dessous avant décision."
+  },
+  "next_step": "Faire valider catégorie, impact, urgence et procédure par le responsable.",
+  "actions_executed": false
+}

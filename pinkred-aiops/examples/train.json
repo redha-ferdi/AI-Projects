@@ -1,0 +1,194 @@
+[
+  {
+    "text": "VPN intersite tunnel indisponible connectivité réseau",
+    "label": "Réseau"
+  },
+  {
+    "text": "perte de paquets sur commutateur réseau",
+    "label": "Réseau"
+  },
+  {
+    "text": "résolution DNS impossible routage défaillant",
+    "label": "Réseau"
+  },
+  {
+    "text": "latence WAN connexion routeur VPN",
+    "label": "Réseau"
+  },
+  {
+    "text": "pare-feu flux bloqué interconnexion site réseau",
+    "label": "Réseau"
+  },
+  {
+    "text": "stockage datastore capacité disque saturé",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "échec sauvegarde restauration serveur",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "cluster ESXi hôte VMware indisponible mémoire",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "latence SAN volume stockage serveur",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "CPU hyperviseur mémoire saturation infrastructure",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "alerte EDR poste événement suspect malware",
+    "label": "Sécurité"
+  },
+  {
+    "text": "authentification suspecte compte compromis MFA",
+    "label": "Sécurité"
+  },
+  {
+    "text": "phishing courriel frauduleux sécurité",
+    "label": "Sécurité"
+  },
+  {
+    "text": "tentative intrusion privilèges anormaux SIEM",
+    "label": "Sécurité"
+  },
+  {
+    "text": "détection malware alerte SOC incident sécurité",
+    "label": "Sécurité"
+  },
+  {
+    "text": "erreur application API HTTP service métier",
+    "label": "Applicatif"
+  },
+  {
+    "text": "exception applicative traitement dossier",
+    "label": "Applicatif"
+  },
+  {
+    "text": "erreur base SQL requête application",
+    "label": "Applicatif"
+  },
+  {
+    "text": "interface web indisponible API erreur",
+    "label": "Applicatif"
+  },
+  {
+    "text": "plantage client logiciel module applicatif",
+    "label": "Applicatif"
+  },
+  {
+    "text": "interface switch port lien ethernet inactif",
+    "label": "Réseau"
+  },
+  {
+    "text": "DHCP adressage IP bail expiré poste réseau",
+    "label": "Réseau"
+  },
+  {
+    "text": "VLAN mauvais tag trunk commutateur",
+    "label": "Réseau"
+  },
+  {
+    "text": "route manquante trafic passerelle inaccessible",
+    "label": "Réseau"
+  },
+  {
+    "text": "tunnel IPsec negotiation VPN déconnecté",
+    "label": "Réseau"
+  },
+  {
+    "text": "pertes paquets latence WAN incident réseau",
+    "label": "Réseau"
+  },
+  {
+    "text": "serveur DNS résolution noms délai dépassé",
+    "label": "Réseau"
+  },
+  {
+    "text": "hôte ESXi alerte mémoire hyperviseur",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "sauvegarde backup job échoué restauration nécessaire",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "datastore espace disque faible snapshot ancien",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "cluster HA capacité CPU insuffisante",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "service système Windows serveur mémoire saturée",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "stockage SAN chemins multipath volume inaccessible",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "redémarrage serveur service système arrêté",
+    "label": "Infrastructure"
+  },
+  {
+    "text": "courriel phishing pièce jointe suspecte",
+    "label": "Sécurité"
+  },
+  {
+    "text": "alerte antivirus malware détection poste",
+    "label": "Sécurité"
+  },
+  {
+    "text": "compte privilégié connexion inhabituelle SIEM",
+    "label": "Sécurité"
+  },
+  {
+    "text": "tentatives échecs authentification brute force",
+    "label": "Sécurité"
+  },
+  {
+    "text": "EDR processus suspect investigation SOC",
+    "label": "Sécurité"
+  },
+  {
+    "text": "vulnérabilité critique correctif sécurité non appliqué",
+    "label": "Sécurité"
+  },
+  {
+    "text": "droits IAM privilège anormal compte compromis",
+    "label": "Sécurité"
+  },
+  {
+    "text": "application web erreur 500 HTTP",
+    "label": "Applicatif"
+  },
+  {
+    "text": "API REST réponse erreur timeout applicatif",
+    "label": "Applicatif"
+  },
+  {
+    "text": "requête SQL erreur transaction base données",
+    "label": "Applicatif"
+  },
+  {
+    "text": "interface métier formulaire exception",
+    "label": "Applicatif"
+  },
+  {
+    "text": "module logiciel impossible ouverture dossier",
+    "label": "Applicatif"
+  },
+  {
+    "text": "service applicatif dépendance indisponible erreur",
+    "label": "Applicatif"
+  },
+  {
+    "text": "échec traitement batch application exception",
+    "label": "Applicatif"
+  }
+]

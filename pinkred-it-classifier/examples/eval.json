@@ -1,0 +1,12 @@
+[
+ {"text":"Tunnel VPN du site sans connectivité","label":"Réseau"},
+ {"text":"Résolution DNS et pertes de paquets","label":"Réseau"},
+ {"text":"Datastore saturé et volume stockage","label":"Infrastructure"},
+ {"text":"Sauvegarde du serveur en échec","label":"Infrastructure"},
+ {"text":"Alerte EDR malware sur un poste","label":"Sécurité"},
+ {"text":"Compte suspect, authentification MFA","label":"Sécurité"},
+ {"text":"Application affiche erreur HTTP de API","label":"Applicatif"},
+ {"text":"Exception logiciel et module applicatif","label":"Applicatif"},
+ {"text":"Organisation du tournoi de basket","label":"ABSTAIN"},
+ {"text":"VPN stockage","label":"ABSTAIN"}
+]
