@@ -1,10 +1,8 @@
 # pinkred · Knowledge Assistant RAG
 
-<!-- pinkred:identity:start -->
 **pinkred AI & AIOps Lab — Redha Ferdi**
 
 *Infrastructure IT & IA appliquée · Architecture de solutions et gouvernance — Recherche documentaire BM25, RAG et Ollama*
-<!-- pinkred:identity:end -->
 
 ![pinkred — emblème cyber](assets/pinkred.webp)
 
@@ -36,14 +34,7 @@ Les noms de modèles sont des exemples : Ollama et les modèles doivent être in
 ## Documents
 Le corpus JSON est dans [knowledge/runbooks.json](knowledge/runbooks.json). Pour un autre corpus local, utiliser `--knowledge chemin.json` avec le même schéma : liste d'objets id, title, text. Pas de recherche Internet, ni import PDF automatique. Les identifiants de citations sont vérifiés, pas la fidélité factuelle.
 
-
 ---
 Démonstrateur pédagogique. Données fictives uniquement. Redha Ferdi · pinkred · 2026.
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
-
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->

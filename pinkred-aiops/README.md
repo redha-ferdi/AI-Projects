@@ -1,10 +1,8 @@
 # pinkred · AIOps Incident Assistant
 
-<!-- pinkred:identity:start -->
 **pinkred AI & AIOps Lab — Redha Ferdi**
 
 *Infrastructure IT & IA appliquée · Architecture de solutions et gouvernance — AIOps · Assistance à l’exploitation et incidents IT*
-<!-- pinkred:identity:end -->
 
 ![pinkred — emblème cyber](assets/pinkred.webp)
 
@@ -40,14 +38,7 @@ python -m unittest discover -s tests -v
 ```
 L'interface propose les options embeddings et génération ; saisir les noms des modèles installés. Ne pas exposer le serveur sur Internet : pas d'authentification multi-utilisateur, pas d'audit sécurisé. Documentation complémentaire : [Knowledge Assistant](../pinkred-knowledge-rag/README.md). Les modules intégrés sont des copies autonomes des composants ; la CI vérifie leur comportement, sans dépendance entre dossiers à l'exécution.
 
-
 ---
 Démonstrateur pédagogique. Données fictives uniquement. Redha Ferdi · pinkred · 2026.
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
-
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->
